@@ -11,5 +11,5 @@ This is the sample output after an optimization runs for 100 Bayesian stage expe
 Above image demonstrates the optimization progress. After each new BEAM evaluation the posterior distribution is updated to return a better Bayesian estimate. 
 <hr>
 
-Multiple visualization scripts can be found at https://github.com/kschhatre/beam-calibration/tree/master/post-processing  
+Multiple visualization scripts can be found at https://github.com/mpikiran/BEAM-Bayes-Opt/tree/main/post-processing  
 More information to come soon...
