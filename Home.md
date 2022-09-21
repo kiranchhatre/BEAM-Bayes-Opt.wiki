@@ -8,6 +8,8 @@ BEAMPyOpt runs on a distributed system in parallel. We have implemented two algo
 
 BEAMPyOpt can restore the optimization information from an existing scenario and restart later to guide the optimizer to search in areas where the model has historically performed well. Our approach can be extended to other objective functions with more input parameters. This improvement will make it easier to calibrate BEAM in new cities.   
 
+(Images are viewed better on a white background.)
+
 
 <p align="center">
   <img src="https://github.com/mpikiran/BEAM-Bayes-Opt/blob/main/Docs/Architecture.png" width="600" align="center">
