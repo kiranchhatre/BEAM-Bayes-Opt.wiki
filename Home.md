@@ -12,7 +12,8 @@ BEAMPyOpt can restore the optimization information from an existing scenario and
 
 
 <p align="center">
-  <img src="https://github.com/mpikiran/BEAM-Bayes-Opt/blob/main/Docs/Architecture.png" width="600" align="center">
+  <img src="https://github.com/kiranchhatre/BEAM-Bayes-Opt/blob/main/Docs/Architecture.png" width="600" 
+align="center">
    <br><br>BEAMPyOpt Software Architecture
 </p>  
 
