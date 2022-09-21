@@ -11,7 +11,7 @@ This module takes the best performing region as the starting point and finds pse
 
  
 <p align="center">
-  <img src="https://github.com/kschhatre/beam-calibration/blob/master/img/BO.png" width="300" align="center">
+  <img src="https://github.com/mpikiran/BEAM-Bayes-Opt/blob/main/Docs/BO.png" width="300" align="center">
 </p>
 
 2. **Successive Halving Block**
@@ -32,7 +32,7 @@ where SH = Successive Halving, b = iteration budget, eta =  proportion of config
 
 3. This model can be summarized as follows:
 <p align="center">
-  <img src="https://github.com/kschhatre/beam-calibration/blob/master/img/model.png" width="300" align="center">
+  <img src="https://github.com/mpikiran/BEAM-Bayes-Opt/blob/main/Docs/model.png" width="300" align="center">
 </p>
 
 
