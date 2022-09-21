@@ -3,7 +3,7 @@ Sub Module 2: Search Space Control Method
 
 This module explores the extent of the search space to supplement the inadequate prior knowledge of a bounded region that restricts the search of the mode choice model's extrema. The pseudo-code can be summarized as follows:
 <p align="center">
-  <img src="https://github.com/mpikiran/BEAM-Bayes-Opt/blob/main/Docs/p-c-controlmethod.PNG" width="500" align="center">
+  <img src="https://github.com/kiranchhatre/BEAM-Bayes-Opt/blob/main/Docs/p-c-controlmethod.PNG" width="500" align="center">
 </p>
 
 This module is composed of two sequential stages:
